@@ -1,0 +1,5 @@
+# Configuración mínima de Jekyll para GitHub Pages.
+# GitHub arma la página de inicio juntando index.html (diseño) con _data/home.yml (textos e imágenes).
+title: Mond Web Design
+exclude:
+  - README.md

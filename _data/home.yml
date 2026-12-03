@@ -1,0 +1,290 @@
+# Contenido de la página de inicio. Se edita desde Pages CMS (pagescms.org).
+seo:
+  titulo: Mond Web Design - Launch a beautiful website built to convert
+  descripcion: Get a strategic, custom Squarespace website that builds trust, communicates your value, and helps the right people take the next step.
+encabezado:
+  menu_01: Portfolio
+  menu_02: Packages
+  menu_03: About
+  menu_04: FAQs
+  imagen_01: images/MOND-LOGO--white.png
+  boton_01: BOOK YOUR FREE INTRO CALL
+  boton_01_link: https://cal.com/mond-webdesign/15min
+seccion_01:
+  imagen_01: images/1-website-design-mond-.jpg
+  imagen_02: images/2-website-design-mond-.jpg
+  imagen_03: images/7-website-design-mond-.jpg
+  imagen_04: images/3-website-design-mond-.jpg
+  imagen_05: images/6-website-design-mond-.jpg
+  imagen_06: images/12-webiste-desing-mond.jpg
+  texto_01: <span class="sqsrte-text-color--white">Booking now · Begin in days</span>
+  titulo_01: Launch a beautiful website built to <span class="sqsrte-text-highlight" data-text-attribute-id="a41e8e4d-3d52-4cd7-bc95-42e0e2ecf21f"><em>convert </em></span>
+  texto_02: Get a strategic, custom website that <strong>builds trust</strong>, <strong>communicates your value</strong>, and helps the right <strong>people take the next step.</strong>
+  boton_01: Book Your Free Intro Call
+  boton_01_link: https://cal.com/mond-webdesign/15min
+seccion_02:
+  titulo_01: We know you've been putting this <em>off</em>
+  subtitulo_01: Maybe for months…
+  texto_01: A website project can feel like a <em>black hole</em> of decisions, revisions, and waiting around for something to finally look right.
+  texto_02: That's <em>not</em> the process here.
+  texto_03: Strategy leads, design follows, and you stay focused on your business while I handle the rest.
+  texto_04: '<strong>The result</strong>: a <em>website</em> that''s <em>strategic, polished, and actually built to convert.</em>'
+seccion_03:
+  titulo_01: Why a website <em>loses</em> clients instead of <span class="sqsrte-text-highlight" data-text-attribute-id="c7f30700-5db3-4b88-bcb8-54cd46c2aedb"><em>winning</em> them</span>
+  texto_01: Most websites don't fail because they look bad. They fail because nobody built them to do a job.
+  subtitulo_01: No clear message
+  texto_02: Visitors land, get confused about what you actually do, and leave before they scroll.
+  subtitulo_02: No reason to trust you
+  texto_03: No proof, no personality, nothing that separates you from every other tab they have open.
+  subtitulo_03: No obvious next step
+  texto_04: Too many options, or none. Either way, visitors leave without doing anything.
+  subtitulo_04: Copy that talks about you, not to them
+  texto_05: Your site describes your services instead of speaking to what your client actually needs.
+  subtitulo_05: A first impression that undersells you
+  texto_06: Dated design or a cluttered layout signals "not quite there yet," even when your work says otherwise.
+  subtitulo_06: No technical foundation
+  texto_07: Slow load times, broken mobile layouts, invisible on Google. Doesn't matter how good the design is if no one sees it.
+seccion_04:
+  texto_01: <span class="sqsrte-text-color--black">My solution</span>
+  titulo_01: <span class="sqsrte-text-color--black"><em>Strategy</em> first. </span>
+  titulo_02: <span class="sqsrte-text-color--black"><em>Design</em> second. </span>
+  titulo_03: <span class="sqsrte-text-color--black"><em>Conversion</em>, always </span><span class="sqsrte-text-highlight" data-text-attribute-id="d82a7cc5-78c7-44b5-8f90-a1fe5e357249"><span class="sqsrte-text-color--black">the goal</span></span><span class="sqsrte-text-color--black">.</span>
+  texto_02: <span class="sqsrte-text-color--black">I build Squarespace websites where every page earns its spot.</span>
+  punto_01: '<span class="sqsrte-text-color--black"><strong>A message that lands</strong>: visitors know what you do and why it matters before they scroll twice</span>'
+  punto_02: '<span class="sqsrte-text-color--black"><strong>A reason to trust you</strong>: proof, tone, and design that make you the obvious choice</span>'
+  punto_03: '<span class="sqsrte-text-color--black"><strong>A reason to act</strong>: one clear path forward, so no one leaves wondering what happens next</span>'
+  boton_01: BOOK YOUR FREE INTRO CALL
+  boton_01_link: https://cal.com/mond-webdesign/15min
+  imagen_01: images/10-webiste-desing-mond.png
+seccion_05:
+  texto_01: Real websites, real results
+  imagen_01: images/4-website-design-mond-.jpg
+  titulo_01: The Garden Awaits
+  punto_01: Lashes shop, designed with a luxury feel that matches the brand and makes browsing and buying products simple.
+  imagen_02: images/1-website-design-mond--2.jpg
+  titulo_02: RS Remodeling &amp; Restoration
+  punto_02: Website built to earn trust and make it easy for local clients to request an estimate.
+  imagen_03: images/5-website-design-mond-.jpg
+  titulo_03: Wholenest
+  punto_03: Natural postpartum products website, built to earn trust and drive sales.
+  imagen_04: images/squarespace_website_wedesigner_expert_paola_mendoza_22.png
+  titulo_04: Jessica Rojas
+  punto_04: Life coach website, designed to clearly present her programs and guide visitors toward booking a call.
+  imagen_05: images/3-website-design-mond--2.jpg
+  titulo_05: Total Talent Solutions
+  punto_05: Consulting firm website built to position expertise and generate qualified inquiries.
+  imagen_06: images/6-website-design-mond--2.png
+  titulo_06: Greater Bay Area Arts Coalition
+  punto_06: Website for an arts and culture organization, built around its programming and fellowship opportunities.
+  boton_01: SEE MORE
+  boton_01_link: /case-studies
+seccion_06:
+  titulo_01: <span class="sqsrte-text-color--white">Results</span>
+  titulo_02: <span class="sqsrte-text-highlight" data-text-attribute-id="f833f005-3c09-4957-b974-0a84b037ff60"><span class="sqsrte-text-color--darkAccent">50+</span></span>
+  texto_01: Websites<br/>launched
+  titulo_03: <span class="sqsrte-text-highlight" data-text-attribute-id="1f04b920-7c03-4eb8-8bf4-e1dd27ab415c"><span class="sqsrte-text-color--darkAccent">7+</span></span>
+  texto_02: Years of<br/>experience
+  titulo_04: <span class="sqsrte-text-highlight" data-text-attribute-id="6d1b40df-24fb-4169-9b3a-5e837c7752d1"><span class="sqsrte-text-color--darkAccent">100%</span></span>
+  texto_03: <span class="sqsrte-text-color--black">client satisfaction on Upwork</span>
+  titulo_05: <span class="sqsrte-text-highlight" data-text-attribute-id="0f545730-c1c5-4cf1-a82e-ddca10dd004a"><span class="sqsrte-text-color--darkAccent">100%</span></span>
+  texto_04: Done-for-you,<br/>start to finish
+seccion_07:
+  imagen_01: images/quotes.png
+  imagen_02: images/Jessica_Lynn_Rojas_Latina_Health_and_Wellness_Coach_Women_of_Color_3910.jpg
+  texto_01: <span class="sqsrte-text-color--black">I loved working with Paola in designing the website for my new company. I had no idea how to create a website and was overwhelmed with the copywriting and design. </span><span class="sqsrte-text-highlight" data-text-attribute-id="b7d206be-7c0a-4fe2-922e-06dd5c31dedc"><span class="sqsrte-text-color--black"><em>She was prompt with her communication, helpful in answering all of my questions, </em></span></span><span class="sqsrte-text-color--black">and provided me with guides, which made me feel more creative and confident. </span>
+  texto_02: <span class="sqsrte-text-color--black">It was such a delight working with Paola </span>as<em> </em><span class="sqsrte-text-highlight" data-text-attribute-id="060af1b5-e4ac-476e-baec-78fb5507f661"><em>she</em><span class="sqsrte-text-color--black"><em> understood my vision and was able to bring it to life with so much more than I expected. </em></span></span><span class="sqsrte-text-color--black">I recommend Paola for your website needs and would consider working with her again to support with any future needs.</span>
+  texto_03: <span class="sqsrte-text-color--black">—Jessica Rojas 🇺🇸</span>
+  imagen_03: images/Rosella-Piras-Naturopata-Oristano-Medicina-Psicosomatica-Riza-37.jpg
+  texto_04: Paola is a highly skilled and meticulous professional. <span class="sqsrte-text-highlight" data-text-attribute-id="67c2cefe-f4c7-4d53-a3d5-899079383851"><em>She helps you express and summarize what you want others to know about you.</em></span> She found just the right words and concepts to introduce me. I’m so glad I had the chance to meet her and work with her. It was a fantastic experience. Top-notch! ⭐⭐⭐⭐⭐
+  texto_05: <span class="sqsrte-text-color--black">—</span>Rosella Piras 🇮🇹
+  imagen_04: images/DR-LISA-JACOBS-child-adolescent-adult-psychiatrist-New-York-City-Montclair-New-Jersey.jpg
+  texto_06: Great experience! We made a website for my business which I've gotten a lot of positive feedback about. <span class="sqsrte-text-highlight" data-text-attribute-id="3f6329de-d12f-4776-a370-7c79e57f0eed"><em>Paola was professional and responsive and easy to work with, </em></span>I would definitely recommend her!
+  texto_07: <span class="sqsrte-text-color--black">—</span>Lisa Jacobs  🇺🇸
+seccion_08:
+  imagen_01: images/3763C4FD-E502-4436-8192-600668003B13_1_105_c.jpg
+  texto_01: <span class="sqsrte-text-color--accent"><strong>Your part</strong></span>
+  subtitulo_01: <strong>All you have to do is…</strong>
+  punto_01: Show up for one kickoff call
+  punto_02: Fill out the strategy questionnaire
+  punto_03: Provide your photos and any assets you want to include
+  punto_04: Provide branding material (or not — I'll help shape it for you)
+  texto_02: <span class="sqsrte-text-color--accent"><strong>My part</strong></span>
+  subtitulo_02: <strong>I will take care of…</strong>
+  punto_05: Refining your brand direction and tone
+  punto_06: Creating a website strategy
+  punto_07: Guiding your copy so every page is clear and conversion-ready
+  punto_08: Building your entire website, page by page
+  punto_09: Making sure it's fast, mobile-ready, and set up to be found on Google
+  punto_10: Training you to run it confidently once it's live
+  titulo_01: You bring <span class="sqsrte-text-highlight" data-text-attribute-id="2b60b7b6-9914-4cd6-b91e-d1ce91ba4b80">your vision</span>. I handle <em>all the rest</em>.
+seccion_09:
+  imagen_01: images/3-squarespace-web-design-premium-designer-seo-businnes-owners-coaches.png
+  texto_01: <span class="sqsrte-text-color--white">The result you will get</span>
+  subtitulo_01: Not just a redesign. A <em>shift</em> in how your business shows up.
+  texto_02: 'Your new site will:'
+  punto_01: <span class="sqsrte-text-color--white">Makes you <em>look as </em><strong><em>credible</em></strong> as you actually are</span>
+  punto_02: <span class="sqsrte-text-color--white">Filters in the <strong><em>clients who are actually a fit</em></strong></span>
+  punto_03: <span class="sqsrte-text-color--white">Makes <strong><em>booking</em></strong> you the obvious next step</span>
+  punto_04: <span class="sqsrte-text-color--white">Acts as a funnel for your <strong><em>sales</em></strong></span>
+  punto_05: <span class="sqsrte-text-color--white"><strong><em>Frees up your time</em></strong> by answering the questions your site should</span>
+  texto_03: <span class="sqsrte-text-color--white">Sounds like exactly what you need?</span>
+  boton_01: Book Your Free Intro Call
+  boton_01_link: https://cal.com/mond-webdesign/15min
+  imagen_02: images/11-webiste-desing-mond.jpg
+  texto_04: Your website includes…
+  titulo_01: Everything handled, so you can <em>focus on your business</em>
+  imagen_03: images/Website-conversion-strategy.png
+  subtitulo_02: <strong>Custom website strategy &amp; build</strong>
+  texto_05: A fully customized Squarespace website designed to represent your business and convert visitors.
+  imagen_04: images/Conversion-Focused-Copy-Guidance.png
+  subtitulo_03: <strong>Conversion-focused copy guidance</strong>
+  texto_06: Strategic input on your messaging, so your copy connects and converts.
+  imagen_05: images/Image-Curation.png
+  subtitulo_04: <strong>Image curation</strong>
+  texto_07: Handpicked, on-brand imagery to elevate your website.
+  imagen_06: images/Integrations.png
+  subtitulo_05: <strong>Integrations</strong>
+  texto_08: Booking systems, email marketing, analytics, and more, connected and working.
+  imagen_07: images/Branding-support-to-tie-your-colors-fonts-and-visuals-together.png
+  subtitulo_06: <strong>Branding styling</strong>
+  texto_09: So your website feels cohesive and intentional.
+  imagen_08: images/Branding-support-to-tie-your-colors-fonts-and-visuals-together-4-.png
+  subtitulo_07: <strong>Technical SEO</strong>
+  texto_10: Fast, clean, and properly structured, so Google can find your site.
+  imagen_09: images/Branding-support-to-tie-your-colors-fonts-and-visuals-together-3-.png
+  subtitulo_08: <strong>Mobile optimization</strong>
+  texto_11: Looks great and works intuitively on any device.
+  imagen_10: images/Full-Ownership-.png
+  subtitulo_09: <strong>Full ownership</strong>
+  texto_12: Your domain, your content, your website, with training so you can manage it confidently.
+seccion_10:
+  titulo_01: The path to your new website
+  texto_01: '<span class="sqsrte-text-color--white"><strong>Before anything gets designed, we get clear on you: your business, your offer, your goals.</strong></span>'
+  punto_01: <span class="sqsrte-text-color--white">You fill out the questionnaire and send your assets</span>
+  punto_02: <span class="sqsrte-text-color--white">I review everything and prep for the build</span>
+  punto_03: <span class="sqsrte-text-color--white">We hop on a kickoff call and confirm direction</span>
+  imagen_01: images/D4350541-997E-46D9-ACC7-72B62816B6FF_1_105_c.jpg
+  texto_02: <span class="sqsrte-text-color--white"><strong>STEP 1</strong></span>
+  subtitulo_01: <span class="sqsrte-text-color--white">Clarity &amp; strategy</span>
+  texto_03: <span class="sqsrte-text-color--white"><strong>Once your prep is finalized, we move into the build.</strong></span>
+  punto_04: <span class="sqsrte-text-color--white">We land on your style guide and visual direction</span>
+  punto_05: <span class="sqsrte-text-color--white">You will get the copy and site structure ready to approve</span>
+  punto_06: <span class="sqsrte-text-color--white">Your homepage is designed to set the tone for everything</span>
+  punto_07: <span class="sqsrte-text-color--white">The full site gets built out, page by pageFull site build, page by page</span>
+  imagen_02: images/BD38BC5F-4E47-4F04-A483-CFAF3F173FD9_1_105_c.jpg
+  texto_04: <span class="sqsrte-text-color--white"><strong>STEP 2</strong></span>
+  subtitulo_02: <span class="sqsrte-text-color--white">Copy, design &amp; build</span>
+  texto_05: <span class="sqsrte-text-color--white"><strong>Testing, polish, and launch, then you're not left on your own.</strong></span>
+  punto_08: <span class="sqsrte-text-color--white">2 weeks of post-launch email support</span>
+  punto_09: <span class="sqsrte-text-color--white">A video tutorial library so you can make updates yourself, anytime</span>
+  imagen_03: images/12-webiste-desing-mond-1.png
+  texto_06: <span class="sqsrte-text-color--white"><strong>STEP 3</strong></span>
+  subtitulo_03: <span class="sqsrte-text-color--white">Refine &amp; launch</span>
+seccion_11:
+  imagen_01: images/quotes.png
+  imagen_02: images/Cynthia-Flores-Latinx-Therapist-in-San-Franscico-Bay-Area-Califonia.jpg
+  texto_01: <span class="sqsrte-text-color--black">I enjoyed working with Paola, she is very knowledgeable and creative in website design and </span><span class="sqsrte-text-highlight" data-text-attribute-id="d55729c4-81fa-4628-9f74-0556b4692520"><span class="sqsrte-text-color--black">I’m so happy with the outcome of my website.</span></span><span class="sqsrte-text-color--black"> </span>
+  texto_02: <span class="sqsrte-text-color--black">She worked with my vision and implemented what I needed and she went above and beyond by updating the SEO’s. She was very professional, prompt with her tasks and I felt supported along the way. She also supported me creating systems to sustain my business and I couldn’t have done this without her help. I highly recommend you to work with Paola.</span>
+  texto_03: <span class="sqsrte-text-color--black">—Cynthia Flores 🇺🇸</span>
+  imagen_03: images/Zinnia.png
+  texto_04: Working with Paola has been a wonderful experience! <span class="sqsrte-text-highlight" data-text-attribute-id="ae6a8132-53ff-411a-826b-2cad49018064"><em>Her knowledge, kindness, flexibility and professionalism makes my work easier. </em></span>She is always offering wonderful feedbacks to improve my website and offerings. It is truly a pleasure to work with her!
+  texto_05: <span class="sqsrte-text-color--black">—Zinnia</span>‍  ‍🇺🇸
+  texto_06: <em>Paola was great to work with. </em><span class="sqsrte-text-highlight" data-text-attribute-id="e09ddb77-d0f1-4208-b9db-fdae9cc156d8"><em>She is very knowledgeable and efficient. </em></span><em>Her communications about the project were very thorough and she hit all of our timelines. She brought some great ideas to the project and did great work!!</em>
+  texto_07: <span class="sqsrte-text-color--black">—</span>Gary  🇺🇸
+seccion_12:
+  texto_01: <span class="sqsrte-text-color--white">Packages</span>
+  subtitulo_01: Invest in design that drives your business
+  subtitulo_02: The Essentials
+  texto_02: <strong><em>A polished, professional website, launched in one week.</em></strong>
+  texto_03: The same strategy-first process as The Signature, built for a smaller site and a faster runway. Perfect if your brand assets, copy, and photos are ready to go, so we can move fast.
+  titulo_01: $ 2300
+  texto_04: <span class="sqsrte-text-color--white"><strong>5-pages website</strong></span>
+  texto_05: '<span class="sqsrte-text-color--white">Includes</span> everything in The Signature, except:'
+  punto_01: Complete Brand Style (colour palette + font selection + moodboard + brand board)
+  punto_02: Market-minded, on-brand copywriting
+  punto_03: Scheduling integration (Acuity, up to 3 services and 3 packages)
+  texto_06: <strong>Timeline:</strong> 1 week
+  texto_07: <strong>Best for:</strong> Service providers who need a clean, professional 5-page site now, and can hand over everything upfront.
+  texto_08: <span class="sqsrte-text-color--white">★ Most Popular</span>
+  subtitulo_03: <span class="sqsrte-text-color--white">The Signature</span>
+  texto_09: <span class="sqsrte-text-color--white"><strong>A premium, fully built-out website designed to establish your authority.</strong></span>
+  texto_10: <span class="sqsrte-text-color--white">Strategy, design, copy guidance, and a full build, handled end to end. You bring the vision; I handle the rest.</span>
+  titulo_02: <span class="sqsrte-text-color--white">$ 3700</span>
+  texto_11: <span class="sqsrte-text-color--white"><strong>10-pages website</strong></span>
+  texto_12: <span class="sqsrte-text-color--white">Includes:</span>
+  punto_04: <span class="sqsrte-text-color--white">Custom design &amp; development aligned with your brand</span>
+  punto_05: <span class="sqsrte-text-color--white">Complete Brand Style (colour palette + font selection + moodboard + brand board)</span>
+  punto_06: <span class="sqsrte-text-color--white">Market-minded, on-brand copywriting</span>
+  punto_07: <span class="sqsrte-text-color--white">Image curation</span>
+  punto_08: <span class="sqsrte-text-color--white">Custom graphic elements, where needed</span>
+  punto_09: <span class="sqsrte-text-color--white">Technical SEO foundations</span>
+  punto_10: <span class="sqsrte-text-color--white">Full responsivity (mobile optimization)</span>
+  punto_11: <span class="sqsrte-text-color--white">2 integrations including scheduling integration (Acuity, up to 3 services and 3 packages)</span>
+  punto_12: <span class="sqsrte-text-color--white">Blog design, fully integrated</span>
+  punto_13: <span class="sqsrte-text-color--white">Training on how to update your site</span>
+  punto_14: <span class="sqsrte-text-color--white">Hosting &amp; domain setup</span>
+  punto_15: <span class="sqsrte-text-color--white">2 rounds of revisions per page</span>
+  punto_16: <span class="sqsrte-text-color--white">2 weeks of support after delivery</span>
+  punto_17: <span class="sqsrte-text-color--white">Cookie bar &amp; legal pages setup</span>
+  punto_18: <span class="sqsrte-text-color--white">20% discount on yearly Squarespace hosting + free domain</span>
+  texto_13: <span class="sqsrte-text-color--white"><strong>Timeline:</strong> 4 weeks</span>
+  texto_14: <span class="sqsrte-text-color--white"><strong>Best for —</strong> service providers who want a polished, professional site launched, with everything handled under one roof.</span>
+  subtitulo_04: The Storefront
+  texto_15: <strong>A complete website and e-commerce experience for businesses ready to sell.</strong>
+  texto_16: The same strategy-first process as The Signature, built out further for businesses ready to sell products or offers directly through their site.
+  titulo_03: $ 6700
+  texto_17: <span class="sqsrte-text-color--white"><strong>15-pages website</strong></span>
+  texto_18: '<span class="sqsrte-text-color--white">Includes</span> everything in The Signature, plus:'
+  punto_19: E-commerce integration, up to 10 products
+  punto_20: 'Full SEO setup: keyword direction and page-level optimization beyond the technical basics'
+  punto_21: Google Business Profile setup (Google Maps / local presence)
+  punto_22: Google Search Console setup &amp; configuration
+  texto_19: <strong>Timeline:</strong> 8-12 weeks
+  texto_20: <strong>Best for:</strong> Service providers who are launching or scaling a shop, a course, or a signature offer that needs its own checkout, not just a page describing it.
+  subtitulo_05: Some projects don't fit neatly into a package, and that's fine.
+  texto_21: If you need multiple languages, custom integrations, a learning platform, or a more complex strategy, let's talk it through directly.
+  texto_22: <a href="https://cal.com/mond-webdesign/15min" target="_blank">Let's Scope Your Project →</a>
+seccion_13:
+  imagen_01: images/Pao_web_design.jpg
+  texto_01: <span class="sqsrte-text-color--white"><strong>Meet your</strong></span>
+  subtitulo_01: <span class="sqsrte-text-color--white">Strategic </span>
+  subtitulo_02: <span class="sqsrte-text-color--white">Designer</span>
+  imagen_02: images/squarespace-circle-member.png
+  subtitulo_03: Hi, I’m Paola, and I’m obsessed with making beautiful websites that convert.
+  texto_02: I've spent the last 7 years designing Squarespace, WordPress and Shopify websites for service providers, nonprofits, and associations, and I've learned exactly what separates a site that just looks nice from one that actually converts.
+  texto_03: Your expertise and your results are already real. My job is making sure your website actually shows it.
+  boton_01: SEE LINKEDIN
+  boton_01_link: https://www.linkedin.com/in/paolamendozacab/
+seccion_14:
+  titulo_01: What you're probably <em>wondering</em>
+  pregunta_01: How long does a website take?
+  punto_01: It depends on the package. The Essentials launches in 1 week, provided your content and assets are ready to go upfront. The Signature takes about 4 weeks, and The Storefront runs 8-12 weeks. Timelines also depend on how quickly you can send what's needed, like photos, copy, and brand assets.
+  pregunta_02: Do you write my website copy?
+  punto_02: For The Signature and The Storefront include market-minded, on-brand copywriting, refined and optimized with the help of AI tools, but every word is shaped by my own strategy and creative direction. AI assists my work; it doesn't replace it. For The Essentials, you'll provide your own copy, and I'll offer guidance to help refine and elevate it.
+  pregunta_03: Do you use AI in your process?
+  punto_03: Yes, as a tool, not a replacement. I use AI to speed up research, tighten copy, and explore ideas faster, but the strategy, the creative choices, and the final judgment on what actually fits your brand come from me. Think of it as an assistant that helps me work more efficiently, not something that does the thinking or creating for me.
+  pregunta_04: What do I need before starting a website project?
+  punto_04: Your brand assets, photos, and any links or tools you want integrated. For The Essentials specifically, everything needs to be ready before we start, since the 1-week timeline doesn't leave room for back-and-forth. If anything isn't ready yet, I'll guide you on what to gather.
+  pregunta_05: Which package is right for me?
+  punto_05: If you want a complete, professionally handled site with strategy, branding, and copy support baked in, The Signature is the best choice. If you already have your content ready and want to move fast, The Essentials gets you live in a week. If you're selling products, courses, or a signature offer, The Storefront adds e-commerce and deeper SEO to the mix.
+  punto_06: Still not sure? <a href="https://cal.com/mond-webdesign/15min" target="_blank">Book an intro call</a> and we'll figure it out together.
+  pregunta_06: Do you work with nonprofits?
+  punto_07: Yes. I work with business owners, service providers, and nonprofits who want a website that reflects the quality of their work and makes it easy for the right people to take the next step, whether that's booking a call, donating, or making a purchase.
+  pregunta_07: What will my payments look like?
+  punto_08: A 50% deposit is due upon signing to secure your project, paid securely by card through Stripe. The remaining 50% is due upon completion.
+  pregunta_08: Do you offer extended payment plans?
+  punto_09: Yes. Just ask, and we'll work out a plan that fits both of us.
+  pregunta_09: Do you only work with Squarespace websites?
+  punto_10: I also work with WordPress and Shopify. However, I find Squarespace to be the most user-friendly platform for business owners to manage on their own, and one that keeps evolving with better tools.
+  pregunta_10: Can I transfer a domain I already own?
+  punto_11: Yes, I'll take care of that for you as part of hosting and domain setup.
+  pregunta_11: Will my new site show up on Google?
+  punto_12: Every package includes SEO foundations from day one. The Storefront goes further, with full SEO setup, Google Business Profile setup, and Search Console configuration. How fast you rank depends on your keywords, your location, how competitive your industry is, and how much you keep building on that foundation after launch, blog posts, backlinks, that kind of thing. The technical groundwork is there from day one, but ranking well usually takes a few months, not a few days.
+  pregunta_12: Will I be able to update the site on my own afterward?
+  punto_13: Yes. Before launch, we'll do a full training session, recorded for future reference, plus 2 weeks of support after launch if anything comes up.
+  pregunta_13: Do you offer ongoing support after the 2 weeks?
+  punto_14: I offer an hourly rate for past clients who need small edits down the line. I recommend a quarterly SEO check-in and a design or copy refresh every 6-12 months to keep your site performing well.
+seccion_15:
+  subtitulo_01: Let's take a real look at what your business actually needs.
+  boton_01: Let's talk
+  boton_01_link: https://cal.com/mond-webdesign/15min

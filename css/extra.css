@@ -1,0 +1,54 @@
+/* Ajustes propios del sitio estático (lo que antes hacía el JS de Squarespace) */
+
+/* Slideshow del hero: imágenes apiladas con fade */
+.sqs-gallery-design-stacked { position: relative; height: auto !important; aspect-ratio: 1200 / 1000; overflow: hidden; }
+.sqs-gallery-design-stacked .slide { position: absolute; inset: 0; opacity: 0; visibility: visible; transition: opacity 1s ease; z-index: 1; }
+.sqs-gallery-design-stacked .slide.is-active { opacity: 1; z-index: 2; }
+.sqs-gallery-design-stacked .slide img { position: absolute !important; inset: 0; width: 100% !important; height: 100% !important; left: 0 !important; top: 0 !important; object-fit: cover; border-radius: 10px; }
+
+/* Acordeón */
+.accordion-item__dropdown { display: block; overflow: hidden; max-height: 0; transition: max-height .4s ease; }
+.accordion-item__dropdown--open { max-height: 1200px; }
+.accordion-item__click-target[aria-expanded="true"] .arrow { transform: rotate(-135deg); }
+
+/* Footer: enlace a la política de privacidad */
+.legal-footer { background: #1c2b23; color: #f6f2ea; text-align: center; padding: 22px 5vw; font-family: 'satoshi-9ihdr4', sans-serif; font-size: 14px; }
+.legal-footer a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
+.legal-footer span { opacity: .75; margin: 0 .6em; }
+
+/* Botón pausa del fondo bokeh */
+.bokeh-toggle { position: absolute; right: 18px; bottom: 18px; z-index: 5; width: 28px; height: 28px; border-radius: 50%; border: 0; background: rgba(246,242,234,.85); display: flex; align-items: center; justify-content: center; gap: 3px; cursor: pointer; padding: 0; }
+.bokeh-toggle span { width: 3px; height: 10px; background: #1c2b23; border-radius: 1px; }
+.bokeh-toggle.is-paused span:first-child { width: 0; height: 0; background: none; border-style: solid; border-width: 6px 0 6px 10px; border-color: transparent transparent transparent #1c2b23; margin-left: 2px; }
+.bokeh-toggle.is-paused span:last-child { display: none; }
+
+/* Subrayado de palabras clave (reemplaza los SVG de Squarespace) */
+.mond-underline {
+  background-image: linear-gradient(var(--u-color), var(--u-color));
+  background-repeat: no-repeat;
+  background-size: 100% var(--u-width);
+  background-position: 0 calc(100% - 0.02em);
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+  padding-bottom: 0.04em;
+}
+.TextShape-node { display: none !important; }
+
+/* Resaltado tipo marcatexto (página de mascotas) */
+.mond-marker {
+  background-color: var(--u-color);
+  border-radius: 0.5em;
+  padding: 0.05em 0.25em;
+  margin: 0 -0.1em;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+}
+
+/* Texto en movimiento (marquee) */
+.Marquee-display { overflow: hidden; }
+.mond-marquee-track { display: flex; width: max-content; animation: mond-marquee linear infinite; }
+.mond-marquee-group { display: flex; flex-shrink: 0; }
+.mond-marquee-item { margin: 0 !important; padding-right: 1.6em; white-space: nowrap; }
+.mond-marquee-pause:hover .mond-marquee-track { animation-play-state: paused; }
+@keyframes mond-marquee { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+@media (prefers-reduced-motion: reduce) { .mond-marquee-track { animation: none; } }
