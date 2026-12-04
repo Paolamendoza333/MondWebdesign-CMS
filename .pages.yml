@@ -1,0 +1,1281 @@
+# Configuración de Pages CMS: qué campos aparecen para editar la página de inicio.
+media:
+  input: images
+  output: images
+content:
+- name: inicio
+  label: Página de inicio
+  type: file
+  path: _data/home.yml
+  format: yaml
+  fields:
+  - name: seo
+    label: SEO (Google y redes sociales)
+    type: object
+    fields:
+    - name: titulo
+      label: Título de la pestaña y de Google
+      type: string
+    - name: descripcion
+      label: Descripción para Google
+      type: text
+  - name: encabezado
+    label: Encabezado (menú y botón)
+    type: object
+    fields:
+    - name: menu_01
+      label: 'Menú: Portfolio'
+      type: string
+    - name: menu_02
+      label: 'Menú: Packages'
+      type: string
+    - name: menu_03
+      label: 'Menú: About'
+      type: string
+    - name: menu_04
+      label: 'Menú: FAQs'
+      type: string
+    - name: imagen_01
+      label: 'Imagen: Mond Web Design'
+      type: image
+      options:
+        extensions:
+        - jpg
+        - jpeg
+        - png
+        - webp
+        - gif
+    - name: boton_01
+      label: 'Botón: BOOK YOUR FREE INTRO CALL'
+      type: string
+    - name: boton_01_link
+      label: 'Link del botón: BOOK YOUR FREE INTRO CALL'
+      type: string
+      description: Dirección a la que lleva el botón (por ejemplo tu link de Cal.com).
+  - name: seccion_01
+    label: 01 · Launch a beautiful website built to con…
+    type: object
+    fields:
+    - name: imagen_01
+      label: 'Imagen: 1-website-design-mond-.png'
+      type: image
+      options:
+        extensions:
+        - jpg
+        - jpeg
+        - png
+        - webp
+        - gif
+    - name: imagen_02
+      label: 'Imagen: 2-website-design-mond-.png'
+      type: image
+      options:
+        extensions:
+        - jpg
+        - jpeg
+        - png
+        - webp
+        - gif
+    - name: imagen_03
+      label: 'Imagen: 7-website-design-mond-.png'
+      type: image
+      options:
+        extensions:
+        - jpg
+        - jpeg
+        - png
+        - webp
+        - gif
+    - name: imagen_04
+      label: 'Imagen: 3-website-design-mond-.png'
+      type: image
+      options:
+        extensions:
+        - jpg
+        - jpeg
+        - png
+        - webp
+        - gif
+    - name: imagen_05
+      label: 'Imagen: 6-website-design-mond-.png'
+      type: image
+      options:
+        extensions:
+        - jpg
+        - jpeg
+        - png
+        - webp
+        - gif
+    - name: imagen_06
+      label: 'Imagen: 12-webiste-desing-mond.png'
+      type: image
+      options:
+        extensions:
+        - jpg
+        - jpeg
+        - png
+        - webp
+        - gif
+    - name: texto_01
+      label: 'Texto: Booking now · Begin in days'
+      type: text
+      description: 'Puedes usar <strong>negritas</strong> y <em>cursivas</em>. No borres las etiquetas <span …> ni </span>: dan el subrayado y los colores.'
+    - name: titulo_01
+      label: 'Título: Launch a beautiful website built to convert'
+      type: text
+      description: 'Puedes usar <strong>negritas</strong> y <em>cursivas</em>. No borres las etiquetas <span …> ni </span>: dan el subrayado y los colores.'
+    - name: texto_02
+      label: 'Texto: Get a strategic, custom website that builds tru…'
+      type: text
+      description: 'Puedes usar <strong>negritas</strong> y <em>cursivas</em>. No borres las etiquetas <span …> ni </span>: dan el subrayado y los colores.'
+    - name: boton_01
+      label: 'Botón: Book Your Free Intro Call'
+      type: string
+    - name: boton_01_link
+      label: 'Link del botón: Book Your Free Intro Call'
+      type: string
+      description: Dirección a la que lleva el botón (por ejemplo tu link de Cal.com).
+  - name: seccion_02
+    label: 02 · We know you've been putting this off
+    type: object
+    fields:
+    - name: titulo_01
+      label: 'Título: We know you''ve been putting this off'
+      type: text
+      description: 'Puedes usar <strong>negritas</strong> y <em>cursivas</em>. No borres las etiquetas <span …> ni </span>: dan el subrayado y los colores.'
+    - name: subtitulo_01
+      label: 'Subtítulo: Maybe for months…'
+      type: string
+    - name: texto_01
+      label: 'Texto: A website project can feel like a black hole of…'
+      type: text
+      description: 'Puedes usar <strong>negritas</strong> y <em>cursivas</em>. No borres las etiquetas <span …> ni </span>: dan el subrayado y los colores.'
+    - name: texto_02
+      label: 'Texto: That''s not the process here.'
+      type: text
+      description: 'Puedes usar <strong>negritas</strong> y <em>cursivas</em>. No borres las etiquetas <span …> ni </span>: dan el subrayado y los colores.'
+    - name: texto_03
+      label: 'Texto: Strategy leads, design follows, and you stay fo…'
+      type: text
+    - name: texto_04
+      label: 'Texto: The result : a website that''s strategic, polish…'
+      type: text
+      description: 'Puedes usar <strong>negritas</strong> y <em>cursivas</em>. No borres las etiquetas <span …> ni </span>: dan el subrayado y los colores.'
+  - name: seccion_03
+    label: 03 · Why a website loses clients instead of…
+    type: object
+    fields:
+    - name: titulo_01
+      label: 'Título: Why a website loses clients instead of winning…'
+      type: text
+      description: 'Puedes usar <strong>negritas</strong> y <em>cursivas</em>. No borres las etiquetas <span …> ni </span>: dan el subrayado y los colores.'
+    - name: texto_01
+      label: 'Texto: Most websites don''t fail because they look bad.…'
+      type: text
+    - name: subtitulo_01
+      label: 'Subtítulo: No clear message'
+      type: string
+    - name: texto_02
+      label: 'Texto: Visitors land, get confused about what you actu…'
+      type: string
+    - name: subtitulo_02
+      label: 'Subtítulo: No reason to trust you'
+      type: string
+    - name: texto_03
+      label: 'Texto: No proof, no personality, nothing that separate…'
+      type: string
+    - name: subtitulo_03
+      label: 'Subtítulo: No obvious next step'
+      type: string
+    - name: texto_04
+      label: 'Texto: Too many options, or none. Either way, visitors…'
+      type: string
+    - name: subtitulo_04
+      label: 'Subtítulo: Copy that talks about you, not to them'
+      type: string
+    - name: texto_05
+      label: 'Texto: Your site describes your services instead of sp…'
+      type: string
+    - name: subtitulo_05
+      label: 'Subtítulo: A first impression that undersells you'
+      type: string
+    - name: texto_06
+      label: 'Texto: Dated design or a cluttered layout signals "not…'
+      type: text
+    - name: subtitulo_06
+      label: 'Subtítulo: No technical foundation'
+      type: string
+    - name: texto_07
+      label: 'Texto: Slow load times, broken mobile layouts, invisib…'
+      type: text
+  - name: seccion_04
+    label: 04 · Strategy first.
+    type: object
+    fields:
+    - name: texto_01
+      label: 'Texto: My solution'
+      type: text
+      description: 'Puedes usar <strong>negritas</strong> y <em>cursivas</em>. No borres las etiquetas <span …> ni </span>: dan el subrayado y los colores.'
+    - name: titulo_01
+      label: 'Título: Strategy first.'
+      type: text
+      description: 'Puedes usar <strong>negritas</strong> y <em>cursivas</em>. No borres las etiquetas <span …> ni </span>: dan el subrayado y los colores.'
+    - name: titulo_02
+      label: 'Título: Design second.'
+      type: text
+      description: 'Puedes usar <strong>negritas</strong> y <em>cursivas</em>. No borres las etiquetas <span …> ni </span>: dan el subrayado y los colores.'
+    - name: titulo_03
+      label: 'Título: Conversion , always the goal .'
+      type: text
+      description: 'Puedes usar <strong>negritas</strong> y <em>cursivas</em>. No borres las etiquetas <span …> ni </span>: dan el subrayado y los colores.'
+    - name: texto_02
+      label: 'Texto: I build Squarespace websites where every page e…'
+      type: text
+      description: 'Puedes usar <strong>negritas</strong> y <em>cursivas</em>. No borres las etiquetas <span …> ni </span>: dan el subrayado y los colores.'
+    - name: punto_01
+      label: 'Punto de lista: A message that lands : visitors know what you d…'
+      type: text
+      description: 'Puedes usar <strong>negritas</strong> y <em>cursivas</em>. No borres las etiquetas <span …> ni </span>: dan el subrayado y los colores.'
+    - name: punto_02
+      label: 'Punto de lista: A reason to trust you : proof, tone, and design…'
+      type: text
+      description: 'Puedes usar <strong>negritas</strong> y <em>cursivas</em>. No borres las etiquetas <span …> ni </span>: dan el subrayado y los colores.'
+    - name: punto_03
+      label: 'Punto de lista: A reason to act : one clear path forward, so no…'
+      type: text
+      description: 'Puedes usar <strong>negritas</strong> y <em>cursivas</em>. No borres las etiquetas <span …> ni </span>: dan el subrayado y los colores.'
+    - name: boton_01
+      label: 'Botón: BOOK YOUR FREE INTRO CALL'
+      type: string
+    - name: boton_01_link
+      label: 'Link del botón: BOOK YOUR FREE INTRO CALL'
+      type: string
+      description: Dirección a la que lleva el botón (por ejemplo tu link de Cal.com).
+    - name: imagen_01
+      label: 'Imagen: 10-webiste-desing-mond.png'
+      type: image
+      options:
+        extensions:
+        - jpg
+        - jpeg
+        - png
+        - webp
+        - gif
+  - name: seccion_05
+    label: 05 · Portafolio
+    type: object
+    fields:
+    - name: texto_01
+      label: 'Texto: Real websites, real results'
+      type: string
+    - name: imagen_01
+      label: 'Imagen: 4-website-design-mond-.jpg'
+      type: image
+      options:
+        extensions:
+        - jpg
+        - jpeg
+        - png
+        - webp
+        - gif
+    - name: titulo_01
+      label: 'Título: The Garden Awaits'
+      type: string
+    - name: punto_01
+      label: 'Punto de lista: Lashes shop, designed with a luxury feel that m…'
+      type: text
+    - name: imagen_02
+      label: 'Imagen: 1-website-design-mond--2.jpg'
+      type: image
+      options:
+        extensions:
+        - jpg
+        - jpeg
+        - png
+        - webp
+        - gif
+    - name: titulo_02
+      label: 'Título: RS Remodeling & Restoration'
+      type: string
+    - name: punto_02
+      label: 'Punto de lista: Website built to earn trust and make it easy fo…'
+      type: string
+    - name: imagen_03
+      label: 'Imagen: 5-website-design-mond-.jpg'
+      type: image
+      options:
+        extensions:
+        - jpg
+        - jpeg
+        - png
+        - webp
+        - gif
+    - name: titulo_03
+      label: 'Título: Wholenest'
+      type: string
+    - name: punto_03
+      label: 'Punto de lista: Natural postpartum products website, built to e…'
+      type: string
+    - name: imagen_04
+      label: 'Imagen: squarespace_website_wedesigner_expert_p…'
+      type: image
+      options:
+        extensions:
+        - jpg
+        - jpeg
+        - png
+        - webp
+        - gif
+    - name: titulo_04
+      label: 'Título: Jessica Rojas'
+      type: string
+    - name: punto_04
+      label: 'Punto de lista: Life coach website, designed to clearly present…'
+      type: text
+    - name: imagen_05
+      label: 'Imagen: 3-website-design-mond--2.jpg'
+      type: image
+      options:
+        extensions:
+        - jpg
+        - jpeg
+        - png
+        - webp
+        - gif
+    - name: titulo_05
+      label: 'Título: Total Talent Solutions'
+      type: string
+    - name: punto_05
+      label: 'Punto de lista: Consulting firm website built to position exper…'
+      type: string
+    - name: imagen_06
+      label: 'Imagen: 6-website-design-mond--2.png'
+      type: image
+      options:
+        extensions:
+        - jpg
+        - jpeg
+        - png
+        - webp
+        - gif
+    - name: titulo_06
+      label: 'Título: Greater Bay Area Arts Coalition'
+      type: string
+    - name: punto_06
+      label: 'Punto de lista: Website for an arts and culture organization, b…'
+      type: text
+    - name: boton_01
+      label: 'Botón: SEE MORE'
+      type: string
+    - name: boton_01_link
+      label: 'Link del botón: SEE MORE'
+      type: string
+      description: Dirección a la que lleva el botón (por ejemplo tu link de Cal.com).
+  - name: seccion_06
+    label: 06 · Results
+    type: object
+    fields:
+    - name: titulo_01
+      label: 'Título: Results'
+      type: text
+      description: 'Puedes usar <strong>negritas</strong> y <em>cursivas</em>. No borres las etiquetas <span …> ni </span>: dan el subrayado y los colores.'
+    - name: titulo_02
+      label: 'Título: 50+'
+      type: text
+      description: 'Puedes usar <strong>negritas</strong> y <em>cursivas</em>. No borres las etiquetas <span …> ni </span>: dan el subrayado y los colores.'
+    - name: texto_01
+      label: 'Texto: Websites launched'
+      type: text
+      description: 'Puedes usar <strong>negritas</strong> y <em>cursivas</em>. No borres las etiquetas <span …> ni </span>: dan el subrayado y los colores.'
+    - name: titulo_03
+      label: 'Título: 7+'
+      type: text
+      description: 'Puedes usar <strong>negritas</strong> y <em>cursivas</em>. No borres las etiquetas <span …> ni </span>: dan el subrayado y los colores.'
+    - name: texto_02
+      label: 'Texto: Years of experience'
+      type: text
+      description: 'Puedes usar <strong>negritas</strong> y <em>cursivas</em>. No borres las etiquetas <span …> ni </span>: dan el subrayado y los colores.'
+    - name: titulo_04
+      label: 'Título: 100%'
+      type: text
+      description: 'Puedes usar <strong>negritas</strong> y <em>cursivas</em>. No borres las etiquetas <span …> ni </span>: dan el subrayado y los colores.'
+    - name: texto_03
+      label: 'Texto: client satisfaction on Upwork'
+      type: text
+      description: 'Puedes usar <strong>negritas</strong> y <em>cursivas</em>. No borres las etiquetas <span …> ni </span>: dan el subrayado y los colores.'
+    - name: titulo_05
+      label: 'Título: 100%'
+      type: text
+      description: 'Puedes usar <strong>negritas</strong> y <em>cursivas</em>. No borres las etiquetas <span …> ni </span>: dan el subrayado y los colores.'
+    - name: texto_04
+      label: 'Texto: Done-for-you, start to finish'
+      type: text
+      description: 'Puedes usar <strong>negritas</strong> y <em>cursivas</em>. No borres las etiquetas <span …> ni </span>: dan el subrayado y los colores.'
+  - name: seccion_07
+    label: 07 · Sección 7
+    type: object
+    fields:
+    - name: imagen_01
+      label: 'Imagen: quotes.png'
+      type: image
+      options:
+        extensions:
+        - jpg
+        - jpeg
+        - png
+        - webp
+        - gif
+    - name: imagen_02
+      label: 'Imagen: Jessica_Lynn_Rojas_Latina_Health_and_We…'
+      type: image
+      options:
+        extensions:
+        - jpg
+        - jpeg
+        - png
+        - webp
+        - gif
+    - name: texto_01
+      label: 'Texto: I loved working with Paola in designing the web…'
+      type: text
+      description: 'Puedes usar <strong>negritas</strong> y <em>cursivas</em>. No borres las etiquetas <span …> ni </span>: dan el subrayado y los colores.'
+    - name: texto_02
+      label: 'Texto: It was such a delight working with Paola as she…'
+      type: text
+      description: 'Puedes usar <strong>negritas</strong> y <em>cursivas</em>. No borres las etiquetas <span …> ni </span>: dan el subrayado y los colores.'
+    - name: texto_03
+      label: 'Texto: —Jessica Rojas 🇺🇸'
+      type: text
+      description: 'Puedes usar <strong>negritas</strong> y <em>cursivas</em>. No borres las etiquetas <span …> ni </span>: dan el subrayado y los colores.'
+    - name: imagen_03
+      label: 'Imagen: Rosella-Piras-Naturopata-Oristano-Medic…'
+      type: image
+      options:
+        extensions:
+        - jpg
+        - jpeg
+        - png
+        - webp
+        - gif
+    - name: texto_04
+      label: 'Texto: Paola is a highly skilled and meticulous profes…'
+      type: text
+      description: 'Puedes usar <strong>negritas</strong> y <em>cursivas</em>. No borres las etiquetas <span …> ni </span>: dan el subrayado y los colores.'
+    - name: texto_05
+      label: 'Texto: — Rosella Piras 🇮🇹'
+      type: text
+      description: 'Puedes usar <strong>negritas</strong> y <em>cursivas</em>. No borres las etiquetas <span …> ni </span>: dan el subrayado y los colores.'
+    - name: imagen_04
+      label: 'Imagen: DR-LISA-JACOBS-child-adolescent-adult-p…'
+      type: image
+      options:
+        extensions:
+        - jpg
+        - jpeg
+        - png
+        - webp
+        - gif
+    - name: texto_06
+      label: 'Texto: Great experience! We made a website for my busi…'
+      type: text
+      description: 'Puedes usar <strong>negritas</strong> y <em>cursivas</em>. No borres las etiquetas <span …> ni </span>: dan el subrayado y los colores.'
+    - name: texto_07
+      label: 'Texto: — Lisa Jacobs 🇺🇸'
+      type: text
+      description: 'Puedes usar <strong>negritas</strong> y <em>cursivas</em>. No borres las etiquetas <span …> ni </span>: dan el subrayado y los colores.'
+  - name: seccion_08
+    label: 08 · You bring your vision . I handle all th…
+    type: object
+    fields:
+    - name: imagen_01
+      label: 'Imagen: 3763C4FD-E502-4436-8192-600668003B13_1_…'
+      type: image
+      options:
+        extensions:
+        - jpg
+        - jpeg
+        - png
+        - webp
+        - gif
+    - name: texto_01
+      label: 'Texto: Your part'
+      type: text
+      description: 'Puedes usar <strong>negritas</strong> y <em>cursivas</em>. No borres las etiquetas <span …> ni </span>: dan el subrayado y los colores.'
+    - name: subtitulo_01
+      label: 'Subtítulo: All you have to do is…'
+      type: text
+      description: 'Puedes usar <strong>negritas</strong> y <em>cursivas</em>. No borres las etiquetas <span …> ni </span>: dan el subrayado y los colores.'
+    - name: punto_01
+      label: 'Punto de lista: Show up for one kickoff call'
+      type: string
+    - name: punto_02
+      label: 'Punto de lista: Fill out the strategy questionnaire'
+      type: string
+    - name: punto_03
+      label: 'Punto de lista: Provide your photos and any assets you want to…'
+      type: string
+    - name: punto_04
+      label: 'Punto de lista: Provide branding material (or not — I''ll help s…'
+      type: string
+    - name: texto_02
+      label: 'Texto: My part'
+      type: text
+      description: 'Puedes usar <strong>negritas</strong> y <em>cursivas</em>. No borres las etiquetas <span …> ni </span>: dan el subrayado y los colores.'
+    - name: subtitulo_02
+      label: 'Subtítulo: I will take care of…'
+      type: text
+      description: 'Puedes usar <strong>negritas</strong> y <em>cursivas</em>. No borres las etiquetas <span …> ni </span>: dan el subrayado y los colores.'
+    - name: punto_05
+      label: 'Punto de lista: Refining your brand direction and tone'
+      type: string
+    - name: punto_06
+      label: 'Punto de lista: Creating a website strategy'
+      type: string
+    - name: punto_07
+      label: 'Punto de lista: Guiding your copy so every page is clear and co…'
+      type: string
+    - name: punto_08
+      label: 'Punto de lista: Building your entire website, page by page'
+      type: string
+    - name: punto_09
+      label: 'Punto de lista: Making sure it''s fast, mobile-ready, and set up…'
+      type: string
+    - name: punto_10
+      label: 'Punto de lista: Training you to run it confidently once it''s li…'
+      type: string
+    - name: titulo_01
+      label: 'Título: You bring your vision . I handle all the rest .'
+      type: text
+      description: 'Puedes usar <strong>negritas</strong> y <em>cursivas</em>. No borres las etiquetas <span …> ni </span>: dan el subrayado y los colores.'
+  - name: seccion_09
+    label: 09 · Everything handled, so you can focus on…
+    type: object
+    fields:
+    - name: imagen_01
+      label: Imagen de fondo de la sección
+      type: image
+      options:
+        extensions:
+        - jpg
+        - jpeg
+        - png
+        - webp
+        - gif
+    - name: texto_01
+      label: 'Texto: The result you will get'
+      type: text
+      description: 'Puedes usar <strong>negritas</strong> y <em>cursivas</em>. No borres las etiquetas <span …> ni </span>: dan el subrayado y los colores.'
+    - name: subtitulo_01
+      label: 'Subtítulo: Not just a redesign. A shift in how your busine…'
+      type: text
+      description: 'Puedes usar <strong>negritas</strong> y <em>cursivas</em>. No borres las etiquetas <span …> ni </span>: dan el subrayado y los colores.'
+    - name: texto_02
+      label: 'Texto: Your new site will:'
+      type: string
+    - name: punto_01
+      label: 'Punto de lista: Makes you look as credible as you actually are'
+      type: text
+      description: 'Puedes usar <strong>negritas</strong> y <em>cursivas</em>. No borres las etiquetas <span …> ni </span>: dan el subrayado y los colores.'
+    - name: punto_02
+      label: 'Punto de lista: Filters in the clients who are actually a fit'
+      type: text
+      description: 'Puedes usar <strong>negritas</strong> y <em>cursivas</em>. No borres las etiquetas <span …> ni </span>: dan el subrayado y los colores.'
+    - name: punto_03
+      label: 'Punto de lista: Makes booking you the obvious next step'
+      type: text
+      description: 'Puedes usar <strong>negritas</strong> y <em>cursivas</em>. No borres las etiquetas <span …> ni </span>: dan el subrayado y los colores.'
+    - name: punto_04
+      label: 'Punto de lista: Acts as a funnel for your sales'
+      type: text
+      description: 'Puedes usar <strong>negritas</strong> y <em>cursivas</em>. No borres las etiquetas <span …> ni </span>: dan el subrayado y los colores.'
+    - name: punto_05
+      label: 'Punto de lista: Frees up your time by answering the questions y…'
+      type: text
+      description: 'Puedes usar <strong>negritas</strong> y <em>cursivas</em>. No borres las etiquetas <span …> ni </span>: dan el subrayado y los colores.'
+    - name: texto_03
+      label: 'Texto: Sounds like exactly what you need?'
+      type: text
+      description: 'Puedes usar <strong>negritas</strong> y <em>cursivas</em>. No borres las etiquetas <span …> ni </span>: dan el subrayado y los colores.'
+    - name: boton_01
+      label: 'Botón: Book Your Free Intro Call'
+      type: string
+    - name: boton_01_link
+      label: 'Link del botón: Book Your Free Intro Call'
+      type: string
+      description: Dirección a la que lleva el botón (por ejemplo tu link de Cal.com).
+    - name: imagen_02
+      label: 'Imagen: 11-webiste-desing-mond.jpg'
+      type: image
+      options:
+        extensions:
+        - jpg
+        - jpeg
+        - png
+        - webp
+        - gif
+    - name: texto_04
+      label: 'Texto: Your website includes…'
+      type: string
+    - name: titulo_01
+      label: 'Título: Everything handled, so you can focus on your bu…'
+      type: text
+      description: 'Puedes usar <strong>negritas</strong> y <em>cursivas</em>. No borres las etiquetas <span …> ni </span>: dan el subrayado y los colores.'
+    - name: imagen_03
+      label: 'Imagen: Website-conversion-strategy.png'
+      type: image
+      options:
+        extensions:
+        - jpg
+        - jpeg
+        - png
+        - webp
+        - gif
+    - name: subtitulo_02
+      label: 'Subtítulo: Custom website strategy & build'
+      type: text
+      description: 'Puedes usar <strong>negritas</strong> y <em>cursivas</em>. No borres las etiquetas <span …> ni </span>: dan el subrayado y los colores.'
+    - name: texto_05
+      label: 'Texto: A fully customized Squarespace website designed…'
+      type: text
+    - name: imagen_04
+      label: 'Imagen: Conversion-Focused-Copy-Guidance.png'
+      type: image
+      options:
+        extensions:
+        - jpg
+        - jpeg
+        - png
+        - webp
+        - gif
+    - name: subtitulo_03
+      label: 'Subtítulo: Conversion-focused copy guidance'
+      type: text
+      description: 'Puedes usar <strong>negritas</strong> y <em>cursivas</em>. No borres las etiquetas <span …> ni </span>: dan el subrayado y los colores.'
+    - name: texto_06
+      label: 'Texto: Strategic input on your messaging, so your copy…'
+      type: string
+    - name: imagen_05
+      label: 'Imagen: Image-Curation.png'
+      type: image
+      options:
+        extensions:
+        - jpg
+        - jpeg
+        - png
+        - webp
+        - gif
+    - name: subtitulo_04
+      label: 'Subtítulo: Image curation'
+      type: text
+      description: 'Puedes usar <strong>negritas</strong> y <em>cursivas</em>. No borres las etiquetas <span …> ni </span>: dan el subrayado y los colores.'
+    - name: texto_07
+      label: 'Texto: Handpicked, on-brand imagery to elevate your we…'
+      type: string
+    - name: imagen_06
+      label: 'Imagen: Integrations.png'
+      type: image
+      options:
+        extensions:
+        - jpg
+        - jpeg
+        - png
+        - webp
+        - gif
+    - name: subtitulo_05
+      label: 'Subtítulo: Integrations'
+      type: text
+      description: 'Puedes usar <strong>negritas</strong> y <em>cursivas</em>. No borres las etiquetas <span …> ni </span>: dan el subrayado y los colores.'
+    - name: texto_08
+      label: 'Texto: Booking systems, email marketing, analytics, an…'
+      type: string
+    - name: imagen_07
+      label: 'Imagen: Branding-support-to-tie-your-colors-fon…'
+      type: image
+      options:
+        extensions:
+        - jpg
+        - jpeg
+        - png
+        - webp
+        - gif
+    - name: subtitulo_06
+      label: 'Subtítulo: Branding styling'
+      type: text
+      description: 'Puedes usar <strong>negritas</strong> y <em>cursivas</em>. No borres las etiquetas <span …> ni </span>: dan el subrayado y los colores.'
+    - name: texto_09
+      label: 'Texto: So your website feels cohesive and intentional.'
+      type: string
+    - name: imagen_08
+      label: 'Imagen: Branding-support-to-tie-your-colors-fon…'
+      type: image
+      options:
+        extensions:
+        - jpg
+        - jpeg
+        - png
+        - webp
+        - gif
+    - name: subtitulo_07
+      label: 'Subtítulo: Technical SEO'
+      type: text
+      description: 'Puedes usar <strong>negritas</strong> y <em>cursivas</em>. No borres las etiquetas <span …> ni </span>: dan el subrayado y los colores.'
+    - name: texto_10
+      label: 'Texto: Fast, clean, and properly structured, so Google…'
+      type: string
+    - name: imagen_09
+      label: 'Imagen: Branding-support-to-tie-your-colors-fon…'
+      type: image
+      options:
+        extensions:
+        - jpg
+        - jpeg
+        - png
+        - webp
+        - gif
+    - name: subtitulo_08
+      label: 'Subtítulo: Mobile optimization'
+      type: text
+      description: 'Puedes usar <strong>negritas</strong> y <em>cursivas</em>. No borres las etiquetas <span …> ni </span>: dan el subrayado y los colores.'
+    - name: texto_11
+      label: 'Texto: Looks great and works intuitively on any device.'
+      type: string
+    - name: imagen_10
+      label: 'Imagen: Full-Ownership-.png'
+      type: image
+      options:
+        extensions:
+        - jpg
+        - jpeg
+        - png
+        - webp
+        - gif
+    - name: subtitulo_09
+      label: 'Subtítulo: Full ownership'
+      type: text
+      description: 'Puedes usar <strong>negritas</strong> y <em>cursivas</em>. No borres las etiquetas <span …> ni </span>: dan el subrayado y los colores.'
+    - name: texto_12
+      label: 'Texto: Your domain, your content, your website, with t…'
+      type: string
+  - name: seccion_10
+    label: 10 · The path to your new website
+    type: object
+    fields:
+    - name: titulo_01
+      label: 'Título: The path to your new website'
+      type: string
+    - name: texto_01
+      label: 'Texto: Before anything gets designed, we get clear on…'
+      type: text
+      description: 'Puedes usar <strong>negritas</strong> y <em>cursivas</em>. No borres las etiquetas <span …> ni </span>: dan el subrayado y los colores.'
+    - name: punto_01
+      label: 'Punto de lista: You fill out the questionnaire and send your as…'
+      type: text
+      description: 'Puedes usar <strong>negritas</strong> y <em>cursivas</em>. No borres las etiquetas <span …> ni </span>: dan el subrayado y los colores.'
+    - name: punto_02
+      label: 'Punto de lista: I review everything and prep for the build'
+      type: text
+      description: 'Puedes usar <strong>negritas</strong> y <em>cursivas</em>. No borres las etiquetas <span …> ni </span>: dan el subrayado y los colores.'
+    - name: punto_03
+      label: 'Punto de lista: We hop on a kickoff call and confirm direction'
+      type: text
+      description: 'Puedes usar <strong>negritas</strong> y <em>cursivas</em>. No borres las etiquetas <span …> ni </span>: dan el subrayado y los colores.'
+    - name: imagen_01
+      label: 'Imagen: D4350541-997E-46D9-ACC7-72B62816B6FF_1_…'
+      type: image
+      options:
+        extensions:
+        - jpg
+        - jpeg
+        - png
+        - webp
+        - gif
+    - name: texto_02
+      label: 'Texto: STEP 1'
+      type: text
+      description: 'Puedes usar <strong>negritas</strong> y <em>cursivas</em>. No borres las etiquetas <span …> ni </span>: dan el subrayado y los colores.'
+    - name: subtitulo_01
+      label: 'Subtítulo: Clarity & strategy'
+      type: text
+      description: 'Puedes usar <strong>negritas</strong> y <em>cursivas</em>. No borres las etiquetas <span …> ni </span>: dan el subrayado y los colores.'
+    - name: texto_03
+      label: 'Texto: Once your prep is finalized, we move into the b…'
+      type: text
+      description: 'Puedes usar <strong>negritas</strong> y <em>cursivas</em>. No borres las etiquetas <span …> ni </span>: dan el subrayado y los colores.'
+    - name: punto_04
+      label: 'Punto de lista: We land on your style guide and visual direction'
+      type: text
+      description: 'Puedes usar <strong>negritas</strong> y <em>cursivas</em>. No borres las etiquetas <span …> ni </span>: dan el subrayado y los colores.'
+    - name: punto_05
+      label: 'Punto de lista: You will get the copy and site structure ready…'
+      type: text
+      description: 'Puedes usar <strong>negritas</strong> y <em>cursivas</em>. No borres las etiquetas <span …> ni </span>: dan el subrayado y los colores.'
+    - name: punto_06
+      label: 'Punto de lista: Your homepage is designed to set the tone for e…'
+      type: text
+      description: 'Puedes usar <strong>negritas</strong> y <em>cursivas</em>. No borres las etiquetas <span …> ni </span>: dan el subrayado y los colores.'
+    - name: punto_07
+      label: 'Punto de lista: The full site gets built out, page by pageFull…'
+      type: text
+      description: 'Puedes usar <strong>negritas</strong> y <em>cursivas</em>. No borres las etiquetas <span …> ni </span>: dan el subrayado y los colores.'
+    - name: imagen_02
+      label: 'Imagen: BD38BC5F-4E47-4F04-A483-CFAF3F173FD9_1_…'
+      type: image
+      options:
+        extensions:
+        - jpg
+        - jpeg
+        - png
+        - webp
+        - gif
+    - name: texto_04
+      label: 'Texto: STEP 2'
+      type: text
+      description: 'Puedes usar <strong>negritas</strong> y <em>cursivas</em>. No borres las etiquetas <span …> ni </span>: dan el subrayado y los colores.'
+    - name: subtitulo_02
+      label: 'Subtítulo: Copy, design & build'
+      type: text
+      description: 'Puedes usar <strong>negritas</strong> y <em>cursivas</em>. No borres las etiquetas <span …> ni </span>: dan el subrayado y los colores.'
+    - name: texto_05
+      label: 'Texto: Testing, polish, and launch, then you''re not le…'
+      type: text
+      description: 'Puedes usar <strong>negritas</strong> y <em>cursivas</em>. No borres las etiquetas <span …> ni </span>: dan el subrayado y los colores.'
+    - name: punto_08
+      label: 'Punto de lista: 2 weeks of post-launch email support'
+      type: text
+      description: 'Puedes usar <strong>negritas</strong> y <em>cursivas</em>. No borres las etiquetas <span …> ni </span>: dan el subrayado y los colores.'
+    - name: punto_09
+      label: 'Punto de lista: A video tutorial library so you can make update…'
+      type: text
+      description: 'Puedes usar <strong>negritas</strong> y <em>cursivas</em>. No borres las etiquetas <span …> ni </span>: dan el subrayado y los colores.'
+    - name: imagen_03
+      label: 'Imagen: 12-webiste-desing-mond-1.png'
+      type: image
+      options:
+        extensions:
+        - jpg
+        - jpeg
+        - png
+        - webp
+        - gif
+    - name: texto_06
+      label: 'Texto: STEP 3'
+      type: text
+      description: 'Puedes usar <strong>negritas</strong> y <em>cursivas</em>. No borres las etiquetas <span …> ni </span>: dan el subrayado y los colores.'
+    - name: subtitulo_03
+      label: 'Subtítulo: Refine & launch'
+      type: text
+      description: 'Puedes usar <strong>negritas</strong> y <em>cursivas</em>. No borres las etiquetas <span …> ni </span>: dan el subrayado y los colores.'
+  - name: seccion_11
+    label: 11 · Sección 11
+    type: object
+    fields:
+    - name: imagen_01
+      label: 'Imagen: quotes.png'
+      type: image
+      options:
+        extensions:
+        - jpg
+        - jpeg
+        - png
+        - webp
+        - gif
+    - name: imagen_02
+      label: 'Imagen: Cynthia-Flores-Latinx-Therapist-in-San-…'
+      type: image
+      options:
+        extensions:
+        - jpg
+        - jpeg
+        - png
+        - webp
+        - gif
+    - name: texto_01
+      label: 'Texto: I enjoyed working with Paola, she is very knowl…'
+      type: text
+      description: 'Puedes usar <strong>negritas</strong> y <em>cursivas</em>. No borres las etiquetas <span …> ni </span>: dan el subrayado y los colores.'
+    - name: texto_02
+      label: 'Texto: She worked with my vision and implemented what…'
+      type: text
+      description: 'Puedes usar <strong>negritas</strong> y <em>cursivas</em>. No borres las etiquetas <span …> ni </span>: dan el subrayado y los colores.'
+    - name: texto_03
+      label: 'Texto: —Cynthia Flores 🇺🇸'
+      type: text
+      description: 'Puedes usar <strong>negritas</strong> y <em>cursivas</em>. No borres las etiquetas <span …> ni </span>: dan el subrayado y los colores.'
+    - name: imagen_03
+      label: 'Imagen: Zinnia.png'
+      type: image
+      options:
+        extensions:
+        - jpg
+        - jpeg
+        - png
+        - webp
+        - gif
+    - name: texto_04
+      label: 'Texto: Working with Paola has been a wonderful experie…'
+      type: text
+      description: 'Puedes usar <strong>negritas</strong> y <em>cursivas</em>. No borres las etiquetas <span …> ni </span>: dan el subrayado y los colores.'
+    - name: texto_05
+      label: 'Texto: —Zinnia ‍ ‍🇺🇸'
+      type: text
+      description: 'Puedes usar <strong>negritas</strong> y <em>cursivas</em>. No borres las etiquetas <span …> ni </span>: dan el subrayado y los colores.'
+    - name: texto_06
+      label: 'Texto: Paola was great to work with. She is very knowl…'
+      type: text
+      description: 'Puedes usar <strong>negritas</strong> y <em>cursivas</em>. No borres las etiquetas <span …> ni </span>: dan el subrayado y los colores.'
+    - name: texto_07
+      label: 'Texto: — Gary 🇺🇸'
+      type: text
+      description: 'Puedes usar <strong>negritas</strong> y <em>cursivas</em>. No borres las etiquetas <span …> ni </span>: dan el subrayado y los colores.'
+  - name: seccion_12
+    label: 12 · Paquetes
+    type: object
+    fields:
+    - name: texto_01
+      label: 'Texto: Packages'
+      type: text
+      description: 'Puedes usar <strong>negritas</strong> y <em>cursivas</em>. No borres las etiquetas <span …> ni </span>: dan el subrayado y los colores.'
+    - name: subtitulo_01
+      label: 'Subtítulo: Invest in design that drives your business'
+      type: string
+    - name: subtitulo_02
+      label: 'Subtítulo: The Essentials'
+      type: string
+    - name: texto_02
+      label: 'Texto: A polished, professional website, launched in o…'
+      type: text
+      description: 'Puedes usar <strong>negritas</strong> y <em>cursivas</em>. No borres las etiquetas <span …> ni </span>: dan el subrayado y los colores.'
+    - name: texto_03
+      label: 'Texto: The same strategy-first process as The Signatur…'
+      type: text
+    - name: titulo_01
+      label: 'Título: $ 2300'
+      type: string
+    - name: texto_04
+      label: 'Texto: 5-pages website'
+      type: text
+      description: 'Puedes usar <strong>negritas</strong> y <em>cursivas</em>. No borres las etiquetas <span …> ni </span>: dan el subrayado y los colores.'
+    - name: texto_05
+      label: 'Texto: Includes everything in The Signature, except:'
+      type: text
+      description: 'Puedes usar <strong>negritas</strong> y <em>cursivas</em>. No borres las etiquetas <span …> ni </span>: dan el subrayado y los colores.'
+    - name: punto_01
+      label: 'Punto de lista: Complete Brand Style (colour palette + font sel…'
+      type: string
+    - name: punto_02
+      label: 'Punto de lista: Market-minded, on-brand copywriting'
+      type: string
+    - name: punto_03
+      label: 'Punto de lista: Scheduling integration (Acuity, up to 3 service…'
+      type: string
+    - name: texto_06
+      label: 'Texto: Timeline: 1 week'
+      type: text
+      description: 'Puedes usar <strong>negritas</strong> y <em>cursivas</em>. No borres las etiquetas <span …> ni </span>: dan el subrayado y los colores.'
+    - name: texto_07
+      label: 'Texto: Best for: Service providers who need a clean, p…'
+      type: text
+      description: 'Puedes usar <strong>negritas</strong> y <em>cursivas</em>. No borres las etiquetas <span …> ni </span>: dan el subrayado y los colores.'
+    - name: texto_08
+      label: 'Texto: ★ Most Popular'
+      type: text
+      description: 'Puedes usar <strong>negritas</strong> y <em>cursivas</em>. No borres las etiquetas <span …> ni </span>: dan el subrayado y los colores.'
+    - name: subtitulo_03
+      label: 'Subtítulo: The Signature'
+      type: text
+      description: 'Puedes usar <strong>negritas</strong> y <em>cursivas</em>. No borres las etiquetas <span …> ni </span>: dan el subrayado y los colores.'
+    - name: texto_09
+      label: 'Texto: A premium, fully built-out website designed to…'
+      type: text
+      description: 'Puedes usar <strong>negritas</strong> y <em>cursivas</em>. No borres las etiquetas <span …> ni </span>: dan el subrayado y los colores.'
+    - name: texto_10
+      label: 'Texto: Strategy, design, copy guidance, and a full bui…'
+      type: text
+      description: 'Puedes usar <strong>negritas</strong> y <em>cursivas</em>. No borres las etiquetas <span …> ni </span>: dan el subrayado y los colores.'
+    - name: titulo_02
+      label: 'Título: $ 3700'
+      type: text
+      description: 'Puedes usar <strong>negritas</strong> y <em>cursivas</em>. No borres las etiquetas <span …> ni </span>: dan el subrayado y los colores.'
+    - name: texto_11
+      label: 'Texto: 10-pages website'
+      type: text
+      description: 'Puedes usar <strong>negritas</strong> y <em>cursivas</em>. No borres las etiquetas <span …> ni </span>: dan el subrayado y los colores.'
+    - name: texto_12
+      label: 'Texto: Includes:'
+      type: text
+      description: 'Puedes usar <strong>negritas</strong> y <em>cursivas</em>. No borres las etiquetas <span …> ni </span>: dan el subrayado y los colores.'
+    - name: punto_04
+      label: 'Punto de lista: Custom design & development aligned with your b…'
+      type: text
+      description: 'Puedes usar <strong>negritas</strong> y <em>cursivas</em>. No borres las etiquetas <span …> ni </span>: dan el subrayado y los colores.'
+    - name: punto_05
+      label: 'Punto de lista: Complete Brand Style (colour palette + font sel…'
+      type: text
+      description: 'Puedes usar <strong>negritas</strong> y <em>cursivas</em>. No borres las etiquetas <span …> ni </span>: dan el subrayado y los colores.'
+    - name: punto_06
+      label: 'Punto de lista: Market-minded, on-brand copywriting'
+      type: text
+      description: 'Puedes usar <strong>negritas</strong> y <em>cursivas</em>. No borres las etiquetas <span …> ni </span>: dan el subrayado y los colores.'
+    - name: punto_07
+      label: 'Punto de lista: Image curation'
+      type: text
+      description: 'Puedes usar <strong>negritas</strong> y <em>cursivas</em>. No borres las etiquetas <span …> ni </span>: dan el subrayado y los colores.'
+    - name: punto_08
+      label: 'Punto de lista: Custom graphic elements, where needed'
+      type: text
+      description: 'Puedes usar <strong>negritas</strong> y <em>cursivas</em>. No borres las etiquetas <span …> ni </span>: dan el subrayado y los colores.'
+    - name: punto_09
+      label: 'Punto de lista: Technical SEO foundations'
+      type: text
+      description: 'Puedes usar <strong>negritas</strong> y <em>cursivas</em>. No borres las etiquetas <span …> ni </span>: dan el subrayado y los colores.'
+    - name: punto_10
+      label: 'Punto de lista: Full responsivity (mobile optimization)'
+      type: text
+      description: 'Puedes usar <strong>negritas</strong> y <em>cursivas</em>. No borres las etiquetas <span …> ni </span>: dan el subrayado y los colores.'
+    - name: punto_11
+      label: 'Punto de lista: 2 integrations including scheduling integration…'
+      type: text
+      description: 'Puedes usar <strong>negritas</strong> y <em>cursivas</em>. No borres las etiquetas <span …> ni </span>: dan el subrayado y los colores.'
+    - name: punto_12
+      label: 'Punto de lista: Blog design, fully integrated'
+      type: text
+      description: 'Puedes usar <strong>negritas</strong> y <em>cursivas</em>. No borres las etiquetas <span …> ni </span>: dan el subrayado y los colores.'
+    - name: punto_13
+      label: 'Punto de lista: Training on how to update your site'
+      type: text
+      description: 'Puedes usar <strong>negritas</strong> y <em>cursivas</em>. No borres las etiquetas <span …> ni </span>: dan el subrayado y los colores.'
+    - name: punto_14
+      label: 'Punto de lista: Hosting & domain setup'
+      type: text
+      description: 'Puedes usar <strong>negritas</strong> y <em>cursivas</em>. No borres las etiquetas <span …> ni </span>: dan el subrayado y los colores.'
+    - name: punto_15
+      label: 'Punto de lista: 2 rounds of revisions per page'
+      type: text
+      description: 'Puedes usar <strong>negritas</strong> y <em>cursivas</em>. No borres las etiquetas <span …> ni </span>: dan el subrayado y los colores.'
+    - name: punto_16
+      label: 'Punto de lista: 2 weeks of support after delivery'
+      type: text
+      description: 'Puedes usar <strong>negritas</strong> y <em>cursivas</em>. No borres las etiquetas <span …> ni </span>: dan el subrayado y los colores.'
+    - name: punto_17
+      label: 'Punto de lista: Cookie bar & legal pages setup'
+      type: text
+      description: 'Puedes usar <strong>negritas</strong> y <em>cursivas</em>. No borres las etiquetas <span …> ni </span>: dan el subrayado y los colores.'
+    - name: punto_18
+      label: 'Punto de lista: 20% discount on yearly Squarespace hosting + fr…'
+      type: text
+      description: 'Puedes usar <strong>negritas</strong> y <em>cursivas</em>. No borres las etiquetas <span …> ni </span>: dan el subrayado y los colores.'
+    - name: texto_13
+      label: 'Texto: Timeline: 4 weeks'
+      type: text
+      description: 'Puedes usar <strong>negritas</strong> y <em>cursivas</em>. No borres las etiquetas <span …> ni </span>: dan el subrayado y los colores.'
+    - name: texto_14
+      label: 'Texto: Best for — service providers who want a polishe…'
+      type: text
+      description: 'Puedes usar <strong>negritas</strong> y <em>cursivas</em>. No borres las etiquetas <span …> ni </span>: dan el subrayado y los colores.'
+    - name: subtitulo_04
+      label: 'Subtítulo: The Storefront'
+      type: string
+    - name: texto_15
+      label: 'Texto: A complete website and e-commerce experience fo…'
+      type: text
+      description: 'Puedes usar <strong>negritas</strong> y <em>cursivas</em>. No borres las etiquetas <span …> ni </span>: dan el subrayado y los colores.'
+    - name: texto_16
+      label: 'Texto: The same strategy-first process as The Signatur…'
+      type: text
+    - name: titulo_03
+      label: 'Título: $ 6700'
+      type: string
+    - name: texto_17
+      label: 'Texto: 15-pages website'
+      type: text
+      description: 'Puedes usar <strong>negritas</strong> y <em>cursivas</em>. No borres las etiquetas <span …> ni </span>: dan el subrayado y los colores.'
+    - name: texto_18
+      label: 'Texto: Includes everything in The Signature, plus:'
+      type: text
+      description: 'Puedes usar <strong>negritas</strong> y <em>cursivas</em>. No borres las etiquetas <span …> ni </span>: dan el subrayado y los colores.'
+    - name: punto_19
+      label: 'Punto de lista: E-commerce integration, up to 10 products'
+      type: string
+    - name: punto_20
+      label: 'Punto de lista: Full SEO setup: keyword direction and page-leve…'
+      type: string
+    - name: punto_21
+      label: 'Punto de lista: Google Business Profile setup (Google Maps / lo…'
+      type: string
+    - name: punto_22
+      label: 'Punto de lista: Google Search Console setup & configuration'
+      type: string
+    - name: texto_19
+      label: 'Texto: Timeline: 8-12 weeks'
+      type: text
+      description: 'Puedes usar <strong>negritas</strong> y <em>cursivas</em>. No borres las etiquetas <span …> ni </span>: dan el subrayado y los colores.'
+    - name: texto_20
+      label: 'Texto: Best for: Service providers who are launching o…'
+      type: text
+      description: 'Puedes usar <strong>negritas</strong> y <em>cursivas</em>. No borres las etiquetas <span …> ni </span>: dan el subrayado y los colores.'
+    - name: subtitulo_05
+      label: 'Subtítulo: Some projects don''t fit neatly into a package,…'
+      type: string
+    - name: texto_21
+      label: 'Texto: If you need multiple languages, custom integrat…'
+      type: text
+    - name: texto_22
+      label: 'Texto: Let''s Scope Your Project →'
+      type: text
+      description: 'Puedes usar <strong>negritas</strong> y <em>cursivas</em>. No borres las etiquetas <span …> ni </span>: dan el subrayado y los colores.'
+  - name: seccion_13
+    label: 13 · Sobre mí
+    type: object
+    fields:
+    - name: imagen_01
+      label: 'Imagen: Pao_web_design.jpg'
+      type: image
+      options:
+        extensions:
+        - jpg
+        - jpeg
+        - png
+        - webp
+        - gif
+    - name: texto_01
+      label: 'Texto: Meet your'
+      type: text
+      description: 'Puedes usar <strong>negritas</strong> y <em>cursivas</em>. No borres las etiquetas <span …> ni </span>: dan el subrayado y los colores.'
+    - name: subtitulo_01
+      label: 'Subtítulo: Strategic'
+      type: text
+      description: 'Puedes usar <strong>negritas</strong> y <em>cursivas</em>. No borres las etiquetas <span …> ni </span>: dan el subrayado y los colores.'
+    - name: subtitulo_02
+      label: 'Subtítulo: Designer'
+      type: text
+      description: 'Puedes usar <strong>negritas</strong> y <em>cursivas</em>. No borres las etiquetas <span …> ni </span>: dan el subrayado y los colores.'
+    - name: imagen_02
+      label: 'Imagen: squarespace-circle-member.png'
+      type: image
+      options:
+        extensions:
+        - jpg
+        - jpeg
+        - png
+        - webp
+        - gif
+    - name: subtitulo_03
+      label: 'Subtítulo: Hi, I’m Paola, and I’m obsessed with making bea…'
+      type: string
+    - name: texto_02
+      label: 'Texto: I''ve spent the last 7 years designing Squarespa…'
+      type: text
+    - name: texto_03
+      label: 'Texto: Your expertise and your results are already rea…'
+      type: text
+    - name: boton_01
+      label: 'Botón: SEE LINKEDIN'
+      type: string
+    - name: boton_01_link
+      label: 'Link del botón: SEE LINKEDIN'
+      type: string
+      description: Dirección a la que lleva el botón (por ejemplo tu link de Cal.com).
+  - name: seccion_14
+    label: 14 · Preguntas frecuentes
+    type: object
+    fields:
+    - name: titulo_01
+      label: 'Título: What you''re probably wondering'
+      type: text
+      description: 'Puedes usar <strong>negritas</strong> y <em>cursivas</em>. No borres las etiquetas <span …> ni </span>: dan el subrayado y los colores.'
+    - name: pregunta_01
+      label: 'Pregunta: How long does a website take?'
+      type: string
+    - name: punto_01
+      label: 'Punto de lista: It depends on the package. The Essentials launc…'
+      type: text
+    - name: pregunta_02
+      label: 'Pregunta: Do you write my website copy?'
+      type: string
+    - name: punto_02
+      label: 'Punto de lista: For The Signature and The Storefront include ma…'
+      type: text
+    - name: pregunta_03
+      label: 'Pregunta: Do you use AI in your process?'
+      type: string
+    - name: punto_03
+      label: 'Punto de lista: Yes, as a tool, not a replacement. I use AI to…'
+      type: text
+    - name: pregunta_04
+      label: 'Pregunta: What do I need before starting a website projec…'
+      type: string
+    - name: punto_04
+      label: 'Punto de lista: Your brand assets, photos, and any links or too…'
+      type: text
+    - name: pregunta_05
+      label: 'Pregunta: Which package is right for me?'
+      type: string
+    - name: punto_05
+      label: 'Punto de lista: If you want a complete, professionally handled…'
+      type: text
+    - name: punto_06
+      label: 'Punto de lista: Still not sure? Book an intro call and we''ll fi…'
+      type: text
+      description: 'Puedes usar <strong>negritas</strong> y <em>cursivas</em>. No borres las etiquetas <span …> ni </span>: dan el subrayado y los colores.'
+    - name: pregunta_06
+      label: 'Pregunta: Do you work with nonprofits?'
+      type: string
+    - name: punto_07
+      label: 'Punto de lista: Yes. I work with business owners, service provi…'
+      type: text
+    - name: pregunta_07
+      label: 'Pregunta: What will my payments look like?'
+      type: string
+    - name: punto_08
+      label: 'Punto de lista: A 50% deposit is due upon signing to secure you…'
+      type: text
+    - name: pregunta_08
+      label: 'Pregunta: Do you offer extended payment plans?'
+      type: string
+    - name: punto_09
+      label: 'Punto de lista: Yes. Just ask, and we''ll work out a plan that f…'
+      type: string
+    - name: pregunta_09
+      label: 'Pregunta: Do you only work with Squarespace websites?'
+      type: string
+    - name: punto_10
+      label: 'Punto de lista: I also work with WordPress and Shopify. However…'
+      type: text
+    - name: pregunta_10
+      label: 'Pregunta: Can I transfer a domain I already own?'
+      type: string
+    - name: punto_11
+      label: 'Punto de lista: Yes, I''ll take care of that for you as part of…'
+      type: string
+    - name: pregunta_11
+      label: 'Pregunta: Will my new site show up on Google?'
+      type: string
+    - name: punto_12
+      label: 'Punto de lista: Every package includes SEO foundations from day…'
+      type: text
+    - name: pregunta_12
+      label: 'Pregunta: Will I be able to update the site on my own aft…'
+      type: string
+    - name: punto_13
+      label: 'Punto de lista: Yes. Before launch, we''ll do a full training se…'
+      type: text
+    - name: pregunta_13
+      label: 'Pregunta: Do you offer ongoing support after the 2 weeks?'
+      type: string
+    - name: punto_14
+      label: 'Punto de lista: I offer an hourly rate for past clients who nee…'
+      type: text
+  - name: seccion_15
+    label: 15 · Sección 15
+    type: object
+    fields:
+    - name: subtitulo_01
+      label: 'Subtítulo: Let''s take a real look at what your business ac…'
+      type: string
+    - name: boton_01
+      label: 'Botón: Let''s talk'
+      type: string
+    - name: boton_01_link
+      label: 'Link del botón: Let''s talk'
+      type: string
+      description: Dirección a la que lleva el botón (por ejemplo tu link de Cal.com).
