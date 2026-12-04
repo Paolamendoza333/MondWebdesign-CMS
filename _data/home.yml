@@ -1,6 +1,8 @@
 seo:
   titulo: Mond Web Design - Launch a beautiful website built to convert
-  descripcion: Your next website
+  descripcion: >-
+    Get a strategic, custom Squarespace website that builds trust, communicates
+    your value, and helps the right people take the next step.
 encabezado:
   menu_01: Portfolio
   menu_02: Packages
@@ -21,11 +23,8 @@ seccion_01:
     Launch a beautiful website built to <span class="sqsrte-text-highlight"
     data-text-attribute-id="a41e8e4d-3d52-4cd7-bc95-42e0e2ecf21f"><em>convert
     </em></span>
-  texto_02: >-
-    Get a strategic, custom website that <strong>builds trust</strong>,
-    <strong>communicates your value</strong>, and helps the right <strong>people
-    take the next step.</strong>
-  boton_01: Book Your Free Intro Call
+  texto_02: Get a webiste
+  boton_01: Call me now
   boton_01_link: https://cal.com/mond-webdesign/15min
 seccion_02:
   titulo_01: We know you've been putting this <em>off</em>
